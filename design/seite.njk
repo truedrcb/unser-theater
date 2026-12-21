@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}UnserTheaTer{% else %}{{ menuetitel or titel }} – UnserTheaTer{% endif %}</title>
+  {% if beschreibung %}<meta name="description" content="{{ beschreibung }}">{% endif %}
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/video.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Hauptmenü">
+      {% for seite in collections.menue %}
+      <a href="{{ seite.url }}"{% if seite.url == page.url %} aria-current="page"{% endif %}>{{ seite.data.menuetitel or seite.data.titel }}</a>
+      {% endfor %}
+    </nav>
+    <h1>{{ titel }}</h1>
+    {% if untertitel %}<p>{{ untertitel }}</p>{% endif %}
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+  <footer>Facebook: <a href="https://www.facebook.com/unser.theater.mannheim">UnserTheaTer</a></footer>
+</body>
+</html>

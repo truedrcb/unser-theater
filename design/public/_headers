@@ -1,0 +1,7 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Die Testadresse *.workers.dev soll nicht in Suchmaschinen erscheinen.
+https://:worker.:konto.workers.dev/*
+  X-Robots-Tag: noindex

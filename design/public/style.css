@@ -1,0 +1,12 @@
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; }
+header { padding: 1em; background: #22516a; color: white; text-align: center; }
+header a { display: inline-block; margin: 0 .5em; color: white; }
+main { max-width: 45em; margin: auto; padding: 1em; }
+footer { padding: 1em; text-align: center; }
+h1, h2 { font-weight: 300; }
+a { color: #226e93; }
+img { max-width: 100%; }
+iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
+
+/* Mehrere Bilder in einem Absatz werden zur Fotogalerie */
+p:has(> img + img) { display: grid; grid-template-columns: 1fr 1fr; gap: .5em; }
