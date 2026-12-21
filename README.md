@@ -3,7 +3,7 @@
 Website der Theatergruppe UnserTheaTer, Mannheim.
 
 - **`inhalt/`**: die Texte als Markdown, eine Datei pro Seite. Bilder liegen in `inhalt/bilder/`.
-- **`design/`**: das Aussehen. `seite.njk` ist der Rahmen für alle Seiten, `public/style.css` enthält Farben und Schrift.
+- **`design/`**: das Aussehen. `seite.njk` ist der Rahmen für alle Seiten, `public/style.css` enthält Farben und Abstände.
 
 ## Texte ändern
 
@@ -15,10 +15,9 @@ Datei in `inhalt/` öffnen, Text ändern, speichern. Oben in jeder Datei stehen 
 | `menue` | Position im Menü; ohne diese Angabe fehlt die Seite im Menü |
 | `menuetitel` | Name im Menü, falls anders als `titel` |
 | `untertitel` | Zeile unter der Überschrift |
-| `banner` | Foto hinter der Überschrift |
 | `beschreibung` | Text für Suchmaschinen |
 
-Eine neue `.md`-Datei ist eine neue Seite. Mehrere Bilder direkt untereinander werden zur Galerie. Ein Link auf ein YouTube-Video wird zum Abspielknopf.
+Eine neue `.md`-Datei ist eine neue Seite. Mehrere Bilder direkt untereinander werden zur Galerie. Ein Link auf ein YouTube-Video spielt das Video direkt auf der Seite ab.
 
 ## Veröffentlichen
 

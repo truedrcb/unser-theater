@@ -10,7 +10,7 @@
   <script src="/video.js" defer></script>
 </head>
 <body>
-  <header{% if banner %} class="foto" style="--foto: url({{ banner }})"{% endif %}>
+  <header>
     <nav aria-label="Hauptmenü">
       {% for seite in collections.menue %}
       <a href="{{ seite.url }}"{% if seite.url == page.url %} aria-current="page"{% endif %}>{{ seite.data.menuetitel or seite.data.titel }}</a>

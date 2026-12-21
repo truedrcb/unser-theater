@@ -1,30 +1,12 @@
-:root { --blau: #226e93; --banner: #22516a; --text: #212121; }
-
-* { box-sizing: border-box; }
-body { margin: 0; color: var(--text); font: 400 1.0625rem/1.6667 system-ui, sans-serif; }
-a { color: var(--blau); }
-h1, h2 { font-weight: 300; line-height: 1.2; }
-h2 { margin: 2.5rem 0 1rem; color: var(--blau); font-size: 1.75rem; }
-h2 a { text-decoration: none; }
-
-header { padding: 1rem 1.5rem 5rem; background: var(--banner); color: #fff; text-align: center; }
-header.foto { padding-bottom: 10rem; background: linear-gradient(rgb(0 0 0 / .55), rgb(0 0 0 / .3)), var(--foto) center / cover; }
-header h1 { margin: 4rem 0 0; font-size: clamp(2.5rem, 8vw, 5rem); letter-spacing: 2px; }
-header p { margin: 1rem 0 0; font-size: 1.5rem; font-weight: 300; }
-
-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.75rem; }
-nav a { padding: .5rem 0; color: #fff; text-decoration: none; text-underline-offset: .35em; }
-nav a:hover, nav a[aria-current] { text-decoration: underline; }
-
-main { max-width: 49rem; min-height: 8rem; margin: 0 auto; padding: 2rem 1.5rem; }
-main img { display: block; max-width: 100%; max-height: 32rem; margin: 0 auto; }
-main li { margin: .5rem 0; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; }
+header { padding: 1em; background: #22516a; color: white; text-align: center; }
+header a { display: inline-block; margin: 0 .5em; color: white; }
+main { max-width: 45em; margin: auto; padding: 1em; }
+footer { padding: 1em; text-align: center; }
+h1, h2 { font-weight: 300; }
+a { color: #226e93; }
+img { max-width: 100%; }
+iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
 
 /* Mehrere Bilder in einem Absatz werden zur Fotogalerie */
-p:has(> img + img) { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: .75rem; }
-
-/* YouTube-Links: Knopf, nach dem Klick Video auf der Seite (video.js) */
-a[href*="youtube.com/watch"] { display: inline-block; padding: .7rem 1.5rem; background: var(--blau); color: #fff; text-decoration: none; }
-iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
-
-footer { padding: 2rem 1.5rem; border-top: 1px solid #ddd; text-align: center; }
+p:has(> img + img) { display: grid; grid-template-columns: 1fr 1fr; gap: .5em; }

@@ -1,7 +1,6 @@
 ---
 titel: Nathan der Weise
 menue: 5
-banner: /bilder/nathan-dreh-1.webp
 beschreibung: „Nathan der Weise“ von Gotthold Ephraim Lessing in der Mannheimer Neufassung von Klaus Servene.
 ---
 
